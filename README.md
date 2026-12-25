@@ -80,3 +80,9 @@ Hard-won production lessons encoded in `src/ev_telematics/readiness.py`:
 Six core sources feed the platform: fleet readiness (primary),
 consolidated master vehicle data (reference), efficiency, utilization,
 vehicle health/consumption, battery usage (incl. SOH CSVs).
+
+## Docs and examples
+
+- [`docs/architecture.md`](docs/architecture.md) — flow diagram and decision notes
+- [`examples/readiness_demo.py`](examples/readiness_demo.py) — runnable readiness demo
+  on synthetic sample data: `PYTHONPATH=src python examples/readiness_demo.py`

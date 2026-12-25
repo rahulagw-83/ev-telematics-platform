@@ -1,0 +1,44 @@
+[
+  {
+    "vehicle_id": "EV-001",
+    "state_of_charge_pct": 92,
+    "at_hub": true,
+    "charging_status": "charged",
+    "active_faults": [],
+    "connected": true,
+    "within_readiness_window": true,
+    "deployed": false
+  },
+  {
+    "vehicle_id": "EV-002",
+    "state_of_charge_pct": 64,
+    "at_hub": false,
+    "charging_status": "charging",
+    "active_faults": [],
+    "connected": true,
+    "within_readiness_window": true,
+    "deployed": true
+  },
+  {
+    "vehicle_id": "EV-003",
+    "state_of_charge_pct": 45,
+    "at_hub": true,
+    "charging_status": "idle_unplugged",
+    "active_faults": [
+      "BMS_WARN"
+    ],
+    "connected": false,
+    "within_readiness_window": false,
+    "deployed": false
+  },
+  {
+    "vehicle_id": "EV-004",
+    "state_of_charge_pct": 88,
+    "at_hub": true,
+    "charging_status": "idle_plugged",
+    "active_faults": [],
+    "connected": true,
+    "within_readiness_window": true,
+    "deployed": false
+  }
+]
